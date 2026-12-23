@@ -1,0 +1,4 @@
+params:
+  seg_quality_prediction:
+    image: "./samples/images/DUKE_120/DUKE_120_0001.nii.gz"
+    tumour_segmentation: "./samples/segmentations/DUKE_120.nii.gz"

@@ -1,0 +1,3 @@
+temp_dir: "./samples/temp_dir"
+pyradiomics_config: "./config/seg_quality/pyradiomics_config.yaml"
+model_paths: "./config/seg_quality/model/KNN"

@@ -1,0 +1,29 @@
+{
+    "KNN": {
+        "Classifier": "KNN",
+        "Kstable": 17,
+        "youdenIndex": 0.70,
+        "BestParamsClassifier": {
+            "classifier__n_neighbors": 10
+        },
+        "feat_selected_names": [
+            "original_shape_MajorAxisLength",
+            "log-sigma-2-0-mm-3D_firstorder_Kurtosis",
+            "log-sigma-2-0-mm-3D_firstorder_Skewness",
+            "log-sigma-3-0-mm-3D_firstorder_Skewness",
+            "log-sigma-3-0-mm-3D_gldm_DependenceVariance",
+            "log-sigma-4-0-mm-3D_firstorder_Skewness",
+            "log-sigma-4-0-mm-3D_gldm_DependenceVariance",
+            "log-sigma-5-0-mm-3D_firstorder_Kurtosis",
+            "log-sigma-5-0-mm-3D_firstorder_RootMeanSquared",
+            "log-sigma-5-0-mm-3D_firstorder_Skewness",
+            "log-sigma-5-0-mm-3D_glrlm_RunVariance",
+            "log-sigma-5-0-mm-3D_gldm_DependenceVariance",
+            "wavelet-LLH_glrlm_RunEntropy",
+            "wavelet-LLH_gldm_DependenceEntropy",
+            "wavelet-LHL_glrlm_RunEntropy",           
+            "wavelet-LLL_firstorder_InterquartileRange",
+            "wavelet-LLL_firstorder_Skewness"
+        ]
+    }
+}

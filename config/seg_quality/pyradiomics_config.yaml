@@ -1,0 +1,30 @@
+imageType:
+  Original: {}
+  LoG:
+    sigma: [2.0, 3.0, 4.0, 5.0]
+  Wavelet: {}
+
+featureClass:
+  shape:
+    - 'MajorAxisLength'
+  firstorder:
+    - 'Kurtosis'
+    - 'Skewness'
+    - 'RootMeanSquared'
+    - 'InterquartileRange'
+  glrlm:
+    - 'RunVariance'
+    - 'RunEntropy'
+  gldm:
+    - 'DependenceVariance'
+    - 'DependenceEntropy'
+
+setting:
+  normalize: true
+  normalizeScale: 100  
+  interpolator: 'sitkBSpline'
+  resampledPixelSpacing: [1, 1, 1]
+  padDistance: 10 
+  binWidth: 30
+  voxelArrayShift: 300
+  label: 1
