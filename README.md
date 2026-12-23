@@ -113,7 +113,7 @@ The following files are written to the `temp_dir` directory:
 
 ## 📝 Citation
 
-If you use this code in your research, please cite the accompanying article:
+If you use this code in your research or find our paper useful, please cite the associated article:
 
 **APA**
 
